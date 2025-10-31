@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<head>
+  <title>Ejercicio 2</title>
+  <style>
+    .galeria {
+      display: flex;
+      gap: 10px;
+    }
+    .columna {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+  
+      padding: 5px;
+      border: 1px solid #ccc;
+    }
+    img {
+      width: 100%;
+      display: block;
+    }
+    @media (max-width: 768px) {
+      .galeria {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="galeria">
+    <div class="columna">
+      <input type ="text">Nombre</input>
+    </div>
+    <div class="columna">
+      <input type ="text">Apellido</input>
+    </div>
+    <div class="columna">
+      <button type = "send">Send</button>
+    </div>fdsf
+  </div>
+</body>
+</html>
